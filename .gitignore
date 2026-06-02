@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment
+.env
+
+# Large output/review files (generated artefacts)
+*_editorial_review.json
+manuscript_editorial_review.json
+
+# Source manuscripts (may contain sensitive content)
+*.docx
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
